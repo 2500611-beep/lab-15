@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Part A — FocusBoard Sprint Board
 **Name:** Laraib Aziz  
 **Registration No:** 2500611  
@@ -48,3 +49,6 @@ GitHub account screenshots and a real green Actions run cannot be generated loca
 
 ### Separate task creation page
 The board page does not contain an inline task form. Select **Create new task** or **New task** in the navigation to open `/new`, where the complete task form is displayed. Existing cards open `/task/:id` for editing and deletion.
+=======
+# lab-15
+>>>>>>> c782ccab68c3b122970a0a0f8ac9abc0e42aef46
